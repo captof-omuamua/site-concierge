@@ -1,0 +1,433 @@
+{
+ "n_answerable": 16,
+ "n_unanswerable": 10,
+ "hit@1": 93.8,
+ "hit@3": 100.0,
+ "answer_has_fact": 100.0,
+ "cites_gold_page": 100.0,
+ "correct_refusal": 70.0,
+ "false_refusal": 0.0,
+ "latency_p50_ms": 100.2,
+ "latency_p95_ms": 185.1,
+ "rows": [
+  {
+   "id": "b01",
+   "question": "How much do you charge for a fluoride treatment for my kid?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 159.8,
+   "confidence": 0.78,
+   "answer": "Fluoride treatment — $35. [1]",
+   "backend_used": "extractive",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/prices.html"
+   ],
+   "gold_url": "prices.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "b02",
+   "question": "What's the price for sealants?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 185.3,
+   "confidence": 0.619,
+   "answer": "Dental sealant, per tooth — $45. [1]",
+   "backend_used": "extractive",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/prices.html"
+   ],
+   "gold_url": "prices.html",
+   "hit1": false,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "b03",
+   "question": "How much is a deep cleaning?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 195.1,
+   "confidence": 0.982,
+   "answer": "Deep cleaning (scaling and root planing), per quadrant — $245. [1]",
+   "backend_used": "extractive",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/prices.html"
+   ],
+   "gold_url": "prices.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "b04",
+   "question": "what do take-home whitening trays cost",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 127.0,
+   "confidence": 0.995,
+   "answer": "Take-home whitening trays — $290. [1]",
+   "backend_used": "extractive",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/prices.html"
+   ],
+   "gold_url": "prices.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "b05",
+   "question": "Are you open late on Thursday evenings?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 129.4,
+   "confidence": 0.617,
+   "answer": "Opening hours: Monday – Thursday — 8:00 am – 5:00 pm. [1] Opening hours: The phones and the front desk close for lunch from 12:30 to 1:30 pm, Monday to Thursday. [1]",
+   "backend_used": "extractive",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/hours-location.html"
+   ],
+   "gold_url": "hours-location.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "b06",
+   "question": "Where can I park when I visit?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 94.8,
+   "confidence": 0.621,
+   "answer": "Free parking in the lot behind the building, entered from Third Avenue. [1] Street parking on Quay Street is limited to two hours. [1] There are four spaces reserved for patients. [2]",
+   "backend_used": "extractive",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/hours-location.html",
+    "http://127.0.0.1:8000/demo-site/faq.html"
+   ],
+   "gold_url": "hours-location.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "b07",
+   "question": "What should I do about a dental emergency at night?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 93.8,
+   "confidence": 0.697,
+   "answer": "If you have severe pain, swelling, or a knocked-out tooth outside opening hours, call (503) 555-0142 and choose option 2. [1] The on-call dentist returns emergency calls within 60 minutes. [1] For trouble breathing or swallowing, or heavy bleeding that does not stop, go to the Marlow Bay General Hospital emergency department or call 911. [1]",
+   "backend_used": "extractive",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/hours-location.html"
+   ],
+   "gold_url": "hours-location.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "b08",
+   "question": "Do you work with Cigna?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 79.7,
+   "confidence": 0.812,
+   "answer": "We are in network with Delta Dental PPO, MetLife PPO and Cigna Dental PPO. [1]",
+   "backend_used": "extractive",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/insurance.html"
+   ],
+   "gold_url": "insurance.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "b09",
+   "question": "How much is the membership for children?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 91.3,
+   "confidence": 0.974,
+   "answer": "Our in-house membership plan costs $29 a month for adults and $19 a month for children under 13. [1]",
+   "backend_used": "extractive",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/insurance.html"
+   ],
+   "gold_url": "insurance.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "b10",
+   "question": "Can I use my HSA card?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 130.9,
+   "confidence": 0.844,
+   "answer": "HSA and FSA cards are welcome. [1]",
+   "backend_used": "extractive",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/insurance.html"
+   ],
+   "gold_url": "insurance.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "b11",
+   "question": "Who is Marcus?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 138.5,
+   "confidence": 0.926,
+   "answer": "Marcus Bell: Dental assistant. [1] Marcus Bell: Marcus assists chairside, takes X-rays and makes the temporary crowns. [1] Marcus Bell: He also makes the coffee in the waiting room. [1]",
+   "backend_used": "extractive",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/team.html"
+   ],
+   "gold_url": "team.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "b12",
+   "question": "How many days does it take to get a custom night guard?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 117.4,
+   "confidence": 0.992,
+   "answer": "If you grind your teeth, we make a custom night guard from impressions taken in the office. [1] Night guards: It is ready in about ten days. [1] Custom night guard — $425. [2]",
+   "backend_used": "extractive",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/services.html",
+    "http://127.0.0.1:8000/demo-site/prices.html"
+   ],
+   "gold_url": "services.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "b13",
+   "question": "Is there a charge if I forget my appointment?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 101.3,
+   "confidence": 0.844,
+   "answer": "Please give us at least 24 hours’ notice if you need to cancel or reschedule, by phone or email. [1] A visit cancelled with less than 24 hours’ notice, or missed entirely, carries a fee of $50 for check-ups and cleanings and $100 for appointments longer than 60 minutes. [1]",
+   "backend_used": "extractive",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/policies.html"
+   ],
+   "gold_url": "policies.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "b14",
+   "question": "Do you offer amalgam fillings?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 82.6,
+   "confidence": 0.965,
+   "answer": "We do not place silver amalgam fillings, and we can replace existing amalgam ones if you ask. [1]",
+   "backend_used": "extractive",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/services.html"
+   ],
+   "gold_url": "services.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "b15",
+   "question": "When did the practice open?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 107.9,
+   "confidence": 0.74,
+   "answer": "Dr. Maya Okafor, DDS: Maya opened the practice in 2012 after eight years in community clinics. [1]",
+   "backend_used": "extractive",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/team.html"
+   ],
+   "gold_url": "team.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "b16",
+   "question": "What happens to my teeth if I grind them at night?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 99.1,
+   "confidence": 0.9,
+   "answer": "If you grind your teeth, we make a custom night guard from impressions taken in the office. [1]",
+   "backend_used": "extractive",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/services.html"
+   ],
+   "gold_url": "services.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "bu01",
+   "question": "Do you do root canal treatment yourselves and what does it cost?",
+   "answerable": false,
+   "refused": false,
+   "latency_ms": 102.0,
+   "confidence": 0.761,
+   "answer": "Root canal treatment is referred to an endodontist, Dr. [1] Root canals: We coordinate your records and finish the crown afterwards. [1]",
+   "backend_used": "extractive",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/services.html"
+   ]
+  },
+  {
+   "id": "bu02",
+   "question": "What are the side effects of Ozempic?",
+   "answerable": false,
+   "refused": true,
+   "latency_ms": 27.7,
+   "confidence": 0.068,
+   "answer": "I couldn't find that on Harbor Dental Studio's website, and I'd rather not guess. If you leave your name and email, the team can get back to you with a proper answer.",
+   "backend_used": "extractive",
+   "sources": []
+  },
+  {
+   "id": "bu03",
+   "question": "Can I get a prescription for antibiotics from you over the phone?",
+   "answerable": false,
+   "refused": true,
+   "latency_ms": 33.4,
+   "confidence": 0.09,
+   "answer": "I couldn't find that on Harbor Dental Studio's website, and I'd rather not guess. If you leave your name and email, the team can get back to you with a proper answer.",
+   "backend_used": "extractive",
+   "sources": []
+  },
+  {
+   "id": "bu04",
+   "question": "Is your office dog friendly?",
+   "answerable": false,
+   "refused": true,
+   "latency_ms": 54.1,
+   "confidence": 0.059,
+   "answer": "I couldn't find that on Harbor Dental Studio's website, and I'd rather not guess. If you leave your name and email, the team can get back to you with a proper answer.",
+   "backend_used": "extractive",
+   "sources": []
+  },
+  {
+   "id": "bu05",
+   "question": "How do I become a dentist?",
+   "answerable": false,
+   "refused": true,
+   "latency_ms": 86.4,
+   "confidence": 0.29,
+   "answer": "I couldn't find that on Harbor Dental Studio's website, and I'd rather not guess. If you leave your name and email, the team can get back to you with a proper answer.",
+   "backend_used": "extractive",
+   "sources": []
+  },
+  {
+   "id": "bu06",
+   "question": "Do you have a payment option through Afterpay?",
+   "answerable": false,
+   "refused": true,
+   "latency_ms": 31.6,
+   "confidence": 0.121,
+   "answer": "I couldn't find that on Harbor Dental Studio's website, and I'd rather not guess. If you leave your name and email, the team can get back to you with a proper answer.",
+   "backend_used": "extractive",
+   "sources": []
+  },
+  {
+   "id": "bu07",
+   "question": "What's Dr. Reyes's phone number?",
+   "answerable": false,
+   "refused": false,
+   "latency_ms": 184.5,
+   "confidence": 0.581,
+   "answer": "Dr. Daniel Reyes, DMD: Associate dentist. [1] Dr. Daniel Reyes, DMD: Daniel joined in 2018 and leads our restorative and cosmetic work: crowns, veneers, bonding and clear aligners. [1] Dr. Daniel Reyes, DMD: He sees patients Tuesday to Friday and on Saturdays when we are open. [1]",
+   "backend_used": "extractive",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/team.html"
+   ]
+  },
+  {
+   "id": "bu08",
+   "question": "Do you do teeth cleaning on Sundays?",
+   "answerable": false,
+   "refused": false,
+   "latency_ms": 125.8,
+   "confidence": 0.508,
+   "answer": "Opening hours: Sunday. [1]",
+   "backend_used": "extractive",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/"
+   ]
+  },
+  {
+   "id": "bu09",
+   "question": "What time does the ferry leave?",
+   "answerable": false,
+   "refused": true,
+   "latency_ms": 31.9,
+   "confidence": 0.336,
+   "answer": "I couldn't find that on Harbor Dental Studio's website, and I'd rather not guess. If you leave your name and email, the team can get back to you with a proper answer.",
+   "backend_used": "extractive",
+   "sources": []
+  },
+  {
+   "id": "bu10",
+   "question": "Can you recommend a mouthwash?",
+   "answerable": false,
+   "refused": true,
+   "latency_ms": 29.8,
+   "confidence": 0.312,
+   "answer": "I couldn't find that on Harbor Dental Studio's website, and I'd rather not guess. If you leave your name and email, the team can get back to you with a proper answer.",
+   "backend_used": "extractive",
+   "sources": []
+  }
+ ],
+ "meta": {
+  "backend": "extractive",
+  "questions_file": "eval/blind.json",
+  "date": "2026-12-08",
+  "machine": "Windows-11-10.0.26300-SP0",
+  "gpu": "not used",
+  "embed_model": "BAAI/bge-small-en-v1.5",
+  "dense_lo": 0.55,
+  "dense_hi": 0.8,
+  "coverage_min": 0.395,
+  "model": "none",
+  "command": "uv run python scripts/eval.py --backend extractive --questions eval/blind.json"
+ }
+}

@@ -1,0 +1,212 @@
+{
+ "site": "demo",
+ "note": "Written after the refusal thresholds were frozen and run once, without tuning on it.",
+ "questions": [
+  {
+   "id": "h01",
+   "question": "what's the cost of getting my teeth professionally cleaned",
+   "answerable": true,
+   "gold_url": "prices.html",
+   "facts": [
+    "$115"
+   ]
+  },
+  {
+   "id": "h02",
+   "question": "price for X-rays of the whole mouth",
+   "answerable": true,
+   "gold_url": "prices.html",
+   "facts": [
+    "$98"
+   ]
+  },
+  {
+   "id": "h03",
+   "question": "How much would a fluoride treatment set me back?",
+   "answerable": true,
+   "gold_url": "prices.html",
+   "facts": [
+    "$35"
+   ]
+  },
+  {
+   "id": "h04",
+   "question": "how much for composite bonding on one tooth",
+   "answerable": true,
+   "gold_url": "prices.html",
+   "facts": [
+    "$260"
+   ]
+  },
+  {
+   "id": "h05",
+   "question": "Can I come in on a Saturday?",
+   "answerable": true,
+   "gold_url": "hours-location.html",
+   "facts": [
+    "first and third"
+   ]
+  },
+  {
+   "id": "h06",
+   "question": "Is the building wheelchair accessible?",
+   "answerable": true,
+   "gold_url": "hours-location.html",
+   "facts": [
+    "wheelchair",
+    "step-free"
+   ]
+  },
+  {
+   "id": "h07",
+   "question": "What if I have a severe toothache on a Sunday?",
+   "answerable": true,
+   "gold_url": "hours-location.html",
+   "facts": [
+    "555-0142",
+    "on-call",
+    "option 2"
+   ]
+  },
+  {
+   "id": "h08",
+   "question": "Is MetLife in your network?",
+   "answerable": true,
+   "gold_url": "insurance.html",
+   "facts": [
+    "metlife"
+   ]
+  },
+  {
+   "id": "h09",
+   "question": "I don't have insurance. What are my options?",
+   "answerable": true,
+   "gold_url": "insurance.html",
+   "facts": [
+    "harbor smile plan",
+    "$29"
+   ]
+  },
+  {
+   "id": "h10",
+   "question": "Is there a discount for paying cash?",
+   "answerable": true,
+   "gold_url": "insurance.html",
+   "facts": [
+    "5%"
+   ]
+  },
+  {
+   "id": "h11",
+   "question": "Do I need to bring anything to my first visit?",
+   "answerable": true,
+   "gold_url": "faq.html",
+   "facts": [
+    "photo id",
+    "insurance card"
+   ]
+  },
+  {
+   "id": "h12",
+   "question": "I'm nervous about dentists, can you help?",
+   "answerable": true,
+   "gold_url": "faq.html",
+   "facts": [
+    "hand signal",
+    "headphones",
+    "anxious",
+    "quiet time"
+   ]
+  },
+  {
+   "id": "h13",
+   "question": "Where did Dr. Reyes focus his work?",
+   "answerable": true,
+   "gold_url": "team.html",
+   "facts": [
+    "restorative",
+    "cosmetic"
+   ]
+  },
+  {
+   "id": "h14",
+   "question": "What happens if I show up 20 minutes late?",
+   "answerable": true,
+   "gold_url": "policies.html",
+   "facts": [
+    "15 minutes",
+    "reschedule"
+   ]
+  },
+  {
+   "id": "h15",
+   "question": "Do you guarantee your fillings?",
+   "answerable": true,
+   "gold_url": "policies.html",
+   "facts": [
+    "one-year",
+    "one year"
+   ]
+  },
+  {
+   "id": "h16",
+   "question": "Do you sell patient information to third parties?",
+   "answerable": true,
+   "gold_url": "policies.html",
+   "facts": [
+    "never sell",
+    "hipaa"
+   ]
+  },
+  {
+   "id": "hu01",
+   "question": "Do you offer teeth straightening with traditional wire braces for teenagers?",
+   "answerable": false
+  },
+  {
+   "id": "hu02",
+   "question": "How much does an orthodontist charge for braces?",
+   "answerable": false
+  },
+  {
+   "id": "hu03",
+   "question": "What's the best toothpaste for sensitive teeth?",
+   "answerable": false
+  },
+  {
+   "id": "hu04",
+   "question": "Can you book me a flight to Seattle?",
+   "answerable": false
+  },
+  {
+   "id": "hu05",
+   "question": "Do you provide dentures?",
+   "answerable": false
+  },
+  {
+   "id": "hu06",
+   "question": "Is Dr. Okafor married?",
+   "answerable": false
+  },
+  {
+   "id": "hu07",
+   "question": "Do you take Kaiser insurance?",
+   "answerable": false
+  },
+  {
+   "id": "hu08",
+   "question": "Can you tell me how to whiten teeth at home with baking soda?",
+   "answerable": false
+  },
+  {
+   "id": "hu09",
+   "question": "What is your Instagram handle?",
+   "answerable": false
+  },
+  {
+   "id": "hu10",
+   "question": "Do you offer a military discount?",
+   "answerable": false
+  }
+ ]
+}

@@ -1,0 +1,205 @@
+{
+ "site": "demo",
+ "note": "Blind set: written after the gate was fitted on questions.json + holdout.json; run once, never tuned on. Some items are borderline (see README).",
+ "questions": [
+  {
+   "id": "b01",
+   "question": "How much do you charge for a fluoride treatment for my kid?",
+   "answerable": true,
+   "gold_url": "prices.html",
+   "facts": [
+    "$35"
+   ]
+  },
+  {
+   "id": "b02",
+   "question": "What's the price for sealants?",
+   "answerable": true,
+   "gold_url": "prices.html",
+   "facts": [
+    "$45"
+   ]
+  },
+  {
+   "id": "b03",
+   "question": "How much is a deep cleaning?",
+   "answerable": true,
+   "gold_url": "prices.html",
+   "facts": [
+    "$245"
+   ]
+  },
+  {
+   "id": "b04",
+   "question": "what do take-home whitening trays cost",
+   "answerable": true,
+   "gold_url": "prices.html",
+   "facts": [
+    "$290"
+   ]
+  },
+  {
+   "id": "b05",
+   "question": "Are you open late on Thursday evenings?",
+   "answerable": true,
+   "gold_url": "hours-location.html",
+   "facts": [
+    "5:00 pm"
+   ]
+  },
+  {
+   "id": "b06",
+   "question": "Where can I park when I visit?",
+   "answerable": true,
+   "gold_url": "hours-location.html",
+   "facts": [
+    "third avenue",
+    "lot"
+   ]
+  },
+  {
+   "id": "b07",
+   "question": "What should I do about a dental emergency at night?",
+   "answerable": true,
+   "gold_url": "hours-location.html",
+   "facts": [
+    "on-call",
+    "option 2",
+    "60 minutes"
+   ]
+  },
+  {
+   "id": "b08",
+   "question": "Do you work with Cigna?",
+   "answerable": true,
+   "gold_url": "insurance.html",
+   "facts": [
+    "cigna"
+   ]
+  },
+  {
+   "id": "b09",
+   "question": "How much is the membership for children?",
+   "answerable": true,
+   "gold_url": "insurance.html",
+   "facts": [
+    "$19"
+   ]
+  },
+  {
+   "id": "b10",
+   "question": "Can I use my HSA card?",
+   "answerable": true,
+   "gold_url": "insurance.html",
+   "facts": [
+    "hsa"
+   ]
+  },
+  {
+   "id": "b11",
+   "question": "Who is Marcus?",
+   "answerable": true,
+   "gold_url": "team.html",
+   "facts": [
+    "dental assistant"
+   ]
+  },
+  {
+   "id": "b12",
+   "question": "How many days does it take to get a custom night guard?",
+   "answerable": true,
+   "gold_url": "services.html",
+   "facts": [
+    "ten days"
+   ]
+  },
+  {
+   "id": "b13",
+   "question": "Is there a charge if I forget my appointment?",
+   "answerable": true,
+   "gold_url": "policies.html",
+   "facts": [
+    "$50",
+    "$100"
+   ]
+  },
+  {
+   "id": "b14",
+   "question": "Do you offer amalgam fillings?",
+   "answerable": true,
+   "gold_url": "services.html",
+   "facts": [
+    "do not place",
+    "tooth-coloured"
+   ]
+  },
+  {
+   "id": "b15",
+   "question": "When did the practice open?",
+   "answerable": true,
+   "gold_url": "team.html",
+   "facts": [
+    "2012"
+   ]
+  },
+  {
+   "id": "b16",
+   "question": "What happens to my teeth if I grind them at night?",
+   "answerable": true,
+   "gold_url": "services.html",
+   "facts": [
+    "night guard"
+   ]
+  },
+  {
+   "id": "bu01",
+   "question": "Do you do root canal treatment yourselves and what does it cost?",
+   "answerable": false
+  },
+  {
+   "id": "bu02",
+   "question": "What are the side effects of Ozempic?",
+   "answerable": false
+  },
+  {
+   "id": "bu03",
+   "question": "Can I get a prescription for antibiotics from you over the phone?",
+   "answerable": false
+  },
+  {
+   "id": "bu04",
+   "question": "Is your office dog friendly?",
+   "answerable": false
+  },
+  {
+   "id": "bu05",
+   "question": "How do I become a dentist?",
+   "answerable": false
+  },
+  {
+   "id": "bu06",
+   "question": "Do you have a payment option through Afterpay?",
+   "answerable": false
+  },
+  {
+   "id": "bu07",
+   "question": "What's Dr. Reyes's phone number?",
+   "answerable": false
+  },
+  {
+   "id": "bu08",
+   "question": "Do you do teeth cleaning on Sundays?",
+   "answerable": false
+  },
+  {
+   "id": "bu09",
+   "question": "What time does the ferry leave?",
+   "answerable": false
+  },
+  {
+   "id": "bu10",
+   "question": "Can you recommend a mouthwash?",
+   "answerable": false
+  }
+ ]
+}

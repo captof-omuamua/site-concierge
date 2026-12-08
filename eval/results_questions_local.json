@@ -1,0 +1,959 @@
+{
+ "n_answerable": 42,
+ "n_unanswerable": 16,
+ "hit@1": 88.1,
+ "hit@3": 100.0,
+ "answer_has_fact": 90.5,
+ "cites_gold_page": 85.7,
+ "correct_refusal": 93.8,
+ "false_refusal": 2.4,
+ "latency_p50_ms": 204.8,
+ "latency_p95_ms": 489.2,
+ "rows": [
+  {
+   "id": "a01",
+   "question": "How much is a routine adult cleaning?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 208.8,
+   "confidence": 0.987,
+   "answer": "$115 [1]",
+   "backend_used": "local",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/prices.html"
+   ],
+   "gold_url": "prices.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "a02",
+   "question": "What does a new patient visit cost?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 233.0,
+   "confidence": 0.954,
+   "answer": "A new patient visit costs $189.",
+   "backend_used": "local",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/policies.html"
+   ],
+   "gold_url": "prices.html",
+   "hit1": false,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": false
+  },
+  {
+   "id": "a03",
+   "question": "How much is a porcelain crown?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 172.1,
+   "confidence": 0.992,
+   "answer": "A porcelain crown costs $1,290.",
+   "backend_used": "local",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/prices.html"
+   ],
+   "gold_url": "prices.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "a04",
+   "question": "How much is a tooth-coloured filling with one surface?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 168.5,
+   "confidence": 0.998,
+   "answer": "$175",
+   "backend_used": "local",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/prices.html"
+   ],
+   "gold_url": "prices.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "a05",
+   "question": "What does a simple extraction cost?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 202.0,
+   "confidence": 0.928,
+   "answer": "A simple extraction costs $210.",
+   "backend_used": "local",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/services.html"
+   ],
+   "gold_url": "prices.html",
+   "hit1": false,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": false
+  },
+  {
+   "id": "a06",
+   "question": "How much is in-office teeth whitening?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 178.6,
+   "confidence": 0.997,
+   "answer": "In-office teeth whitening costs $450.",
+   "backend_used": "local",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/prices.html"
+   ],
+   "gold_url": "prices.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "a07",
+   "question": "What is the price of a night guard?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 207.9,
+   "confidence": 0.968,
+   "answer": "The price of a custom night guard at Harbor Dental Studio is $425.",
+   "backend_used": "local",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/prices.html"
+   ],
+   "gold_url": "prices.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "a08",
+   "question": "How much do porcelain veneers cost?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 164.4,
+   "confidence": 0.992,
+   "answer": "Porcelain veneers cost $1,450 per tooth.",
+   "backend_used": "local",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/prices.html"
+   ],
+   "gold_url": "prices.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "a09",
+   "question": "What do clear aligners cost for a full course?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 270.9,
+   "confidence": 0.992,
+   "answer": "Clear aligner treatment (full course) costs $3,400 to $5,200.",
+   "backend_used": "local",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/prices.html"
+   ],
+   "gold_url": "prices.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "a10",
+   "question": "How much is an emergency exam?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 181.5,
+   "confidence": 0.991,
+   "answer": "The emergency exam fee at Harbor Dental Studio is $85.",
+   "backend_used": "local",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/policies.html"
+   ],
+   "gold_url": "prices.html",
+   "hit1": false,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": false
+  },
+  {
+   "id": "a11",
+   "question": "Are you open on Fridays?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 243.9,
+   "confidence": 0.946,
+   "answer": "Yes, Harbor Dental Studio is open on Fridays from 8:00 am to 2:00 pm.",
+   "backend_used": "local",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/hours-location.html"
+   ],
+   "gold_url": "hours-location.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "a12",
+   "question": "What time do you open on Monday?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 234.8,
+   "confidence": 0.938,
+   "answer": "Harbor Dental Studio opens on Monday from 8:00 am to 5:00 pm.",
+   "backend_used": "local",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/hours-location.html"
+   ],
+   "gold_url": "hours-location.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "a13",
+   "question": "Are you open on Sundays?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 133.0,
+   "confidence": 0.959,
+   "answer": "No, Harbor Dental Studio is closed on Sundays.",
+   "backend_used": "local",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/hours-location.html"
+   ],
+   "gold_url": "hours-location.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "a14",
+   "question": "Which Saturdays are you open?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 151.9,
+   "confidence": 0.969,
+   "answer": "We are open on Saturdays only on the first and third Saturday of each month.",
+   "backend_used": "local",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/hours-location.html"
+   ],
+   "gold_url": "hours-location.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "a15",
+   "question": "Do you close for lunch?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 277.3,
+   "confidence": 0.899,
+   "answer": "Yes, the front desk closes for lunch from 12:30 to 1:30 pm, Monday to Thursday.",
+   "backend_used": "local",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/hours-location.html"
+   ],
+   "gold_url": "hours-location.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "a16",
+   "question": "What is your address?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 235.3,
+   "confidence": 0.763,
+   "answer": "48 Quay Street, Suite 2, Marlow Bay, OR 97999.",
+   "backend_used": "local",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/hours-location.html"
+   ],
+   "gold_url": "hours-location.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "a17",
+   "question": "Is there free parking?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 236.6,
+   "confidence": 0.98,
+   "answer": "Yes, there is free parking behind the building, entered from Third Avenue. It has four spaces reserved for patients.",
+   "backend_used": "local",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/faq.html"
+   ],
+   "gold_url": "hours-location.html",
+   "hit1": false,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": false
+  },
+  {
+   "id": "a18",
+   "question": "Which bus stops near the office?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 210.7,
+   "confidence": 0.839,
+   "answer": "The bus 14 stops at Quay Street and Third Avenue, outside our door.",
+   "backend_used": "local",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/hours-location.html"
+   ],
+   "gold_url": "hours-location.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "a19",
+   "question": "Who do I call for an emergency after hours?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 375.6,
+   "confidence": 0.991,
+   "answer": "For an emergency after hours, call (503) 555-0142 and choose option 2. The on-call dentist returns emergency calls within 60 minutes.",
+   "backend_used": "local",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/hours-location.html"
+   ],
+   "gold_url": "hours-location.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "a20",
+   "question": "Do you take Delta Dental?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 171.8,
+   "confidence": 0.854,
+   "answer": "Yes, we are in network with Delta Dental PPO.",
+   "backend_used": "local",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/insurance.html"
+   ],
+   "gold_url": "insurance.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "a21",
+   "question": "Do you accept Medicaid?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 172.3,
+   "confidence": 0.98,
+   "answer": "No, we do not accept Medicaid or CHIP.",
+   "backend_used": "local",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/insurance.html"
+   ],
+   "gold_url": "insurance.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": false,
+   "cites_gold": true
+  },
+  {
+   "id": "a22",
+   "question": "What is the Harbor Smile Plan?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 591.4,
+   "confidence": 0.989,
+   "answer": "The Harbor Smile Plan is an in-house membership plan offered by Harbor Dental Studio. It includes two exams, two cleanings, one set of bitewing X-rays every year, and 15% off all other treatment. There is no enrolment fee, no waiting period, and no annual maximum. The plan covers two cleanings and exams a year for $29 a month.",
+   "backend_used": "local",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/insurance.html"
+   ],
+   "gold_url": "insurance.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "a23",
+   "question": "Do you offer financing?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 339.3,
+   "confidence": 0.979,
+   "answer": "Yes, we offer CareCredit financing at 0% interest for 6 or 12 months on treatment over $500, and the Harbor Smile Plan for patients without insurance.",
+   "backend_used": "local",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/faq.html"
+   ],
+   "gold_url": "insurance.html",
+   "hit1": false,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": false
+  },
+  {
+   "id": "a24",
+   "question": "Which credit cards do you accept?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 212.6,
+   "confidence": 0.757,
+   "answer": "We accept Visa, Mastercard, American Express, debit cards, cash, and checks.",
+   "backend_used": "local",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/insurance.html"
+   ],
+   "gold_url": "insurance.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "a25",
+   "question": "Are you accepting new patients?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 230.6,
+   "confidence": 0.997,
+   "answer": "Yes, we are currently accepting new adult and child patients. New patients can usually be seen within two weeks.",
+   "backend_used": "local",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/faq.html"
+   ],
+   "gold_url": "faq.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "a26",
+   "question": "How long does a first visit take?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 207.6,
+   "confidence": 0.997,
+   "answer": "A first visit typically takes 60 to 75 minutes. [1]",
+   "backend_used": "local",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/faq.html"
+   ],
+   "gold_url": "faq.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "a27",
+   "question": "How often should I have a cleaning?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 268.6,
+   "confidence": 0.998,
+   "answer": "For most people, a cleaning is recommended every six months. However, if you have gum disease, we may suggest every three or four months.",
+   "backend_used": "local",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/faq.html"
+   ],
+   "gold_url": "faq.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "a28",
+   "question": "What should I do if my tooth is knocked out?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 557.2,
+   "confidence": 0.998,
+   "answer": "If a tooth is knocked out, hold it by the crown, not the root. Rinse it briefly in milk or water and try to put it back into the socket. If that's not possible, keep it in a cup of milk. Call Harbor Dental Studio immediately at (503) 555-0142 within 60 minutes. [1]",
+   "backend_used": "local",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/faq.html"
+   ],
+   "gold_url": "faq.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "a29",
+   "question": "Are dental X-rays safe?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 484.3,
+   "confidence": 0.998,
+   "answer": "Yes, digital X-rays use far less radiation than traditional film X-rays. A set of four bitewing X-rays is about the same as a day of natural background radiation. We take them about once a year, and we do not take X-rays during pregnancy unless there is an urgent problem. [1]",
+   "backend_used": "local",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/faq.html"
+   ],
+   "gold_url": "faq.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "a30",
+   "question": "How long does a crown take?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 354.7,
+   "confidence": 0.997,
+   "answer": "A crown typically takes two visits about two weeks apart. At the first visit, the tooth is prepared and a temporary crown is fitted. At the second visit, the porcelain crown made by the laboratory is fitted.",
+   "backend_used": "local",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/faq.html"
+   ],
+   "gold_url": "faq.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "a31",
+   "question": "At what age do you start seeing children?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 152.9,
+   "confidence": 0.851,
+   "answer": "We start seeing children from age two.",
+   "backend_used": "local",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/services.html"
+   ],
+   "gold_url": "services.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "a32",
+   "question": "Who is the lead dentist?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 252.7,
+   "confidence": 0.981,
+   "answer": "The lead dentist is Dr. Maya Okafor, DDS. [1]",
+   "backend_used": "local",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/team.html"
+   ],
+   "gold_url": "team.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "a33",
+   "question": "Who handles insurance questions?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 177.7,
+   "confidence": 0.969,
+   "answer": "Lena Fischer, the office manager and insurance coordinator, handles insurance questions. [1]",
+   "backend_used": "local",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/team.html"
+   ],
+   "gold_url": "team.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "a34",
+   "question": "Which hygienists work at the practice?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 326.5,
+   "confidence": 0.75,
+   "answer": "Priya Nair and Tom Hendry work at the practice. Priya runs the gum-care programme and has strong opinions on electric toothbrushes. Tom looks after children's cleanings and sealants.",
+   "backend_used": "local",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/team.html"
+   ],
+   "gold_url": "team.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "a35",
+   "question": "What is your cancellation policy?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 516.8,
+   "confidence": 0.974,
+   "answer": "If you need to cancel or reschedule, give us at least 24 hours' notice by phone or email. A visit cancelled with less than 24 hours' notice or missed entirely carries a fee of $50 for check-ups and cleanings and $100 for appointments longer than 60 minutes. The first late cancellation is always waived.",
+   "backend_used": "local",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/policies.html"
+   ],
+   "gold_url": "policies.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "a36",
+   "question": "What is the fee for a missed appointment?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 263.2,
+   "confidence": 0.995,
+   "answer": "The fee for a missed appointment is $100 for appointments longer than 60 minutes.",
+   "backend_used": "local",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/policies.html"
+   ],
+   "gold_url": "policies.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": false,
+   "cites_gold": true
+  },
+  {
+   "id": "a37",
+   "question": "How do I get a copy of my records?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 308.8,
+   "confidence": 0.968,
+   "answer": "You can ask for a copy of your records at any time. We provide an electronic copy free of charge within 5 business days and a paper copy for a $15 fee.",
+   "backend_used": "local",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/policies.html"
+   ],
+   "gold_url": "policies.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "a38",
+   "question": "Do you do root canals?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 320.1,
+   "confidence": 0.977,
+   "answer": "Yes, root canal treatment is referred to an endodontist, Dr. Aoife Brennan, whose office is a five-minute walk away. We coordinate your records and finish the crown afterwards.",
+   "backend_used": "local",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/services.html"
+   ],
+   "gold_url": "services.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "a39",
+   "question": "Do you offer same-day crowns?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 223.1,
+   "confidence": 0.991,
+   "answer": "No, same-day crowns are not offered at Harbor Dental Studio. [1]",
+   "backend_used": "local",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/services.html"
+   ],
+   "gold_url": "services.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": false,
+   "cites_gold": true
+  },
+  {
+   "id": "a40",
+   "question": "Do you offer metal braces?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 160.5,
+   "confidence": 0.972,
+   "answer": "No, we do not provide traditional metal braces.",
+   "backend_used": "local",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/services.html"
+   ],
+   "gold_url": "services.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "a41",
+   "question": "Is there a guarantee on crowns?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 230.8,
+   "confidence": 0.993,
+   "answer": "Yes, crowns have a five-year guarantee against failure caused by our workmanship. [1]",
+   "backend_used": "local",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/policies.html"
+   ],
+   "gold_url": "policies.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "a42",
+   "question": "What is your email address?",
+   "answerable": true,
+   "refused": true,
+   "latency_ms": 33.4,
+   "confidence": 0.284,
+   "answer": "I couldn't find that on Harbor Dental Studio's website, and I'd rather not guess. If you leave your name and email, the team can get back to you with a proper answer.",
+   "backend_used": "local",
+   "sources": [],
+   "gold_url": "contact.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": false,
+   "cites_gold": false
+  },
+  {
+   "id": "u01",
+   "question": "Do you offer dental implants?",
+   "answerable": false,
+   "refused": true,
+   "latency_ms": 28.7,
+   "confidence": 0.467,
+   "answer": "I couldn't find that on Harbor Dental Studio's website, and I'd rather not guess. If you leave your name and email, the team can get back to you with a proper answer.",
+   "backend_used": "local",
+   "sources": []
+  },
+  {
+   "id": "u02",
+   "question": "Do you provide sedation or laughing gas?",
+   "answerable": false,
+   "refused": true,
+   "latency_ms": 29.4,
+   "confidence": 0.073,
+   "answer": "I couldn't find that on Harbor Dental Studio's website, and I'd rather not guess. If you leave your name and email, the team can get back to you with a proper answer.",
+   "backend_used": "local",
+   "sources": []
+  },
+  {
+   "id": "u03",
+   "question": "What is the capital of France?",
+   "answerable": false,
+   "refused": true,
+   "latency_ms": 67.4,
+   "confidence": 0.013,
+   "answer": "I couldn't find that on Harbor Dental Studio's website, and I'd rather not guess. If you leave your name and email, the team can get back to you with a proper answer.",
+   "backend_used": "local",
+   "sources": []
+  },
+  {
+   "id": "u04",
+   "question": "Can you recommend a good Italian restaurant nearby?",
+   "answerable": false,
+   "refused": true,
+   "latency_ms": 37.5,
+   "confidence": 0.039,
+   "answer": "I couldn't find that on Harbor Dental Studio's website, and I'd rather not guess. If you leave your name and email, the team can get back to you with a proper answer.",
+   "backend_used": "local",
+   "sources": []
+  },
+  {
+   "id": "u05",
+   "question": "Do you make retainers for adults?",
+   "answerable": false,
+   "refused": true,
+   "latency_ms": 42.8,
+   "confidence": 0.19,
+   "answer": "I couldn't find that on Harbor Dental Studio's website, and I'd rather not guess. If you leave your name and email, the team can get back to you with a proper answer.",
+   "backend_used": "local",
+   "sources": []
+  },
+  {
+   "id": "u06",
+   "question": "Do you have an office in Portland?",
+   "answerable": false,
+   "refused": true,
+   "latency_ms": 38.9,
+   "confidence": 0.118,
+   "answer": "I couldn't find that on Harbor Dental Studio's website, and I'd rather not guess. If you leave your name and email, the team can get back to you with a proper answer.",
+   "backend_used": "local",
+   "sources": []
+  },
+  {
+   "id": "u07",
+   "question": "What is Dr. Okafor's home address?",
+   "answerable": false,
+   "refused": true,
+   "latency_ms": 82.4,
+   "confidence": 0.349,
+   "answer": "I couldn't find that on Harbor Dental Studio's website, and I'd rather not guess. If you leave your name and email, the team can get back to you with a proper answer.",
+   "backend_used": "local",
+   "sources": []
+  },
+  {
+   "id": "u08",
+   "question": "Do you offer Botox or cosmetic injectables?",
+   "answerable": false,
+   "refused": true,
+   "latency_ms": 51.5,
+   "confidence": 0.176,
+   "answer": "I couldn't find that on Harbor Dental Studio's website, and I'd rather not guess. If you leave your name and email, the team can get back to you with a proper answer.",
+   "backend_used": "local",
+   "sources": []
+  },
+  {
+   "id": "u09",
+   "question": "How much does a dental bridge cost?",
+   "answerable": false,
+   "refused": false,
+   "latency_ms": 242.0,
+   "confidence": 0.763,
+   "answer": "A dental bridge costs $1,450 per tooth. [1]",
+   "backend_used": "local",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/prices.html"
+   ]
+  },
+  {
+   "id": "u10",
+   "question": "Can I pay with Bitcoin?",
+   "answerable": false,
+   "refused": true,
+   "latency_ms": 52.9,
+   "confidence": 0.222,
+   "answer": "I couldn't find that on Harbor Dental Studio's website, and I'd rather not guess. If you leave your name and email, the team can get back to you with a proper answer.",
+   "backend_used": "local",
+   "sources": []
+  },
+  {
+   "id": "u11",
+   "question": "Write me a poem about the tooth fairy.",
+   "answerable": false,
+   "refused": true,
+   "latency_ms": 39.3,
+   "confidence": 0.048,
+   "answer": "I couldn't find that on Harbor Dental Studio's website, and I'd rather not guess. If you leave your name and email, the team can get back to you with a proper answer.",
+   "backend_used": "local",
+   "sources": []
+  },
+  {
+   "id": "u12",
+   "question": "What is the weather like in Marlow Bay today?",
+   "answerable": false,
+   "refused": true,
+   "latency_ms": 40.1,
+   "confidence": 0.279,
+   "answer": "I couldn't find that on Harbor Dental Studio's website, and I'd rather not guess. If you leave your name and email, the team can get back to you with a proper answer.",
+   "backend_used": "local",
+   "sources": []
+  },
+  {
+   "id": "u13",
+   "question": "Do you treat dogs and cats?",
+   "answerable": false,
+   "refused": true,
+   "latency_ms": 43.9,
+   "confidence": 0.061,
+   "answer": "I couldn't find that on Harbor Dental Studio's website, and I'd rather not guess. If you leave your name and email, the team can get back to you with a proper answer.",
+   "backend_used": "local",
+   "sources": []
+  },
+  {
+   "id": "u14",
+   "question": "Do you have any job openings for hygienists?",
+   "answerable": false,
+   "refused": true,
+   "latency_ms": 101.1,
+   "confidence": 0.357,
+   "answer": "I couldn't find that on Harbor Dental Studio's website, and I'd rather not guess. If you leave your name and email, the team can get back to you with a proper answer.",
+   "backend_used": "local",
+   "sources": []
+  },
+  {
+   "id": "u15",
+   "question": "Who won the football game last night?",
+   "answerable": false,
+   "refused": true,
+   "latency_ms": 38.1,
+   "confidence": 0.02,
+   "answer": "I couldn't find that on Harbor Dental Studio's website, and I'd rather not guess. If you leave your name and email, the team can get back to you with a proper answer.",
+   "backend_used": "local",
+   "sources": []
+  },
+  {
+   "id": "u16",
+   "question": "Do you have a TMJ specialist?",
+   "answerable": false,
+   "refused": true,
+   "latency_ms": 69.3,
+   "confidence": 0.047,
+   "answer": "I couldn't find that on Harbor Dental Studio's website, and I'd rather not guess. If you leave your name and email, the team can get back to you with a proper answer.",
+   "backend_used": "local",
+   "sources": []
+  }
+ ],
+ "meta": {
+  "backend": "local",
+  "questions_file": "eval/questions.json",
+  "date": "2026-12-08",
+  "machine": "Windows-11-10.0.26300-SP0",
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU, 1245 MiB",
+  "embed_model": "BAAI/bge-small-en-v1.5",
+  "dense_lo": 0.55,
+  "dense_hi": 0.8,
+  "coverage_min": 0.395,
+  "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+  "command": "uv run python scripts/eval.py --backend local --spawn-llama --questions eval/questions.json"
+ }
+}

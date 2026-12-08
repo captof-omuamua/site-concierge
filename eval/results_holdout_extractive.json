@@ -1,0 +1,430 @@
+{
+ "n_answerable": 16,
+ "n_unanswerable": 10,
+ "hit@1": 93.8,
+ "hit@3": 100.0,
+ "answer_has_fact": 68.8,
+ "cites_gold_page": 75.0,
+ "correct_refusal": 60.0,
+ "false_refusal": 25.0,
+ "latency_p50_ms": 86.6,
+ "latency_p95_ms": 167.9,
+ "rows": [
+  {
+   "id": "h01",
+   "question": "what's the cost of getting my teeth professionally cleaned",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 149.2,
+   "confidence": 0.827,
+   "answer": "In-office teeth whitening — $450. [1] Dental sealant, per tooth — $45. [2]",
+   "backend_used": "extractive",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/prices.html",
+    "http://127.0.0.1:8000/demo-site/prices.html"
+   ],
+   "gold_url": "prices.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": false,
+   "cites_gold": true
+  },
+  {
+   "id": "h02",
+   "question": "price for X-rays of the whole mouth",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 166.3,
+   "confidence": 0.804,
+   "answer": "Bitewing X-rays (set of four) — $48. [1] Full-mouth X-rays — $98. [1]",
+   "backend_used": "extractive",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/prices.html"
+   ],
+   "gold_url": "prices.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "h03",
+   "question": "How much would a fluoride treatment set me back?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 168.5,
+   "confidence": 0.876,
+   "answer": "Fluoride treatment is offered at every child visit and to adults who are prone to cavities. [1] Fluoride treatment — $35. [2]",
+   "backend_used": "extractive",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/services.html",
+    "http://127.0.0.1:8000/demo-site/prices.html"
+   ],
+   "gold_url": "prices.html",
+   "hit1": false,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "h04",
+   "question": "how much for composite bonding on one tooth",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 152.5,
+   "confidence": 0.984,
+   "answer": "Composite bonding, per tooth — $260. [1]",
+   "backend_used": "extractive",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/prices.html"
+   ],
+   "gold_url": "prices.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "h05",
+   "question": "Can I come in on a Saturday?",
+   "answerable": true,
+   "refused": true,
+   "latency_ms": 34.4,
+   "confidence": 0.365,
+   "answer": "I couldn't find that on Harbor Dental Studio's website, and I'd rather not guess. If you leave your name and email, the team can get back to you with a proper answer.",
+   "backend_used": "extractive",
+   "sources": [],
+   "gold_url": "hours-location.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": false,
+   "cites_gold": false
+  },
+  {
+   "id": "h06",
+   "question": "Is the building wheelchair accessible?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 91.9,
+   "confidence": 0.898,
+   "answer": "The office is step-free from the street, and our restroom is wheelchair accessible. [1]",
+   "backend_used": "extractive",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/hours-location.html"
+   ],
+   "gold_url": "hours-location.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "h07",
+   "question": "What if I have a severe toothache on a Sunday?",
+   "answerable": true,
+   "refused": true,
+   "latency_ms": 34.0,
+   "confidence": 0.36,
+   "answer": "I couldn't find that on Harbor Dental Studio's website, and I'd rather not guess. If you leave your name and email, the team can get back to you with a proper answer.",
+   "backend_used": "extractive",
+   "sources": [],
+   "gold_url": "hours-location.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": false,
+   "cites_gold": false
+  },
+  {
+   "id": "h08",
+   "question": "Is MetLife in your network?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 83.6,
+   "confidence": 0.973,
+   "answer": "We are in network with Delta Dental PPO, MetLife PPO and Cigna Dental PPO. [1]",
+   "backend_used": "extractive",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/insurance.html"
+   ],
+   "gold_url": "insurance.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "h09",
+   "question": "I don't have insurance. What are my options?",
+   "answerable": true,
+   "refused": true,
+   "latency_ms": 30.1,
+   "confidence": 0.336,
+   "answer": "I couldn't find that on Harbor Dental Studio's website, and I'd rather not guess. If you leave your name and email, the team can get back to you with a proper answer.",
+   "backend_used": "extractive",
+   "sources": [],
+   "gold_url": "insurance.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": false,
+   "cites_gold": false
+  },
+  {
+   "id": "h10",
+   "question": "Is there a discount for paying cash?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 94.4,
+   "confidence": 0.944,
+   "answer": "Paying in cash or by check on the day of treatment earns a 5% discount on treatment that insurance does not cover. [1]",
+   "backend_used": "extractive",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/insurance.html"
+   ],
+   "gold_url": "insurance.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "h11",
+   "question": "Do I need to bring anything to my first visit?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 86.0,
+   "confidence": 0.939,
+   "answer": "Bring a photo ID, your insurance card, and a list of any medications you take. [1] If you have recent dental X-rays from another office, ask them to send them to hello@harbordental.example. [1] We take X-rays, do a full exam and a cleaning, and then talk through what we found and what, if anything, needs treatment. [2]",
+   "backend_used": "extractive",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/faq.html",
+    "http://127.0.0.1:8000/demo-site/faq.html"
+   ],
+   "gold_url": "faq.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "h12",
+   "question": "I'm nervous about dentists, can you help?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 138.0,
+   "confidence": 0.539,
+   "answer": "Tell us when you book. [1] We schedule you at a quiet time of day, explain each step before we do it, and agree a hand signal so you can pause at any moment. [1] You are welcome to bring headphones. [1]",
+   "backend_used": "extractive",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/faq.html"
+   ],
+   "gold_url": "faq.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "h13",
+   "question": "Where did Dr. Reyes focus his work?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 104.7,
+   "confidence": 0.791,
+   "answer": "Dr. Daniel Reyes, DMD: Daniel joined in 2018 and leads our restorative and cosmetic work: crowns, veneers, bonding and clear aligners. [1]",
+   "backend_used": "extractive",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/team.html"
+   ],
+   "gold_url": "team.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "h14",
+   "question": "What happens if I show up 20 minutes late?",
+   "answerable": true,
+   "refused": true,
+   "latency_ms": 29.2,
+   "confidence": 0.374,
+   "answer": "I couldn't find that on Harbor Dental Studio's website, and I'd rather not guess. If you leave your name and email, the team can get back to you with a proper answer.",
+   "backend_used": "extractive",
+   "sources": [],
+   "gold_url": "policies.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": false,
+   "cites_gold": false
+  },
+  {
+   "id": "h15",
+   "question": "Do you guarantee your fillings?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 60.2,
+   "confidence": 0.994,
+   "answer": "Fillings carry a one-year guarantee and crowns a five-year guarantee against failure caused by our workmanship. [1]",
+   "backend_used": "extractive",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/policies.html"
+   ],
+   "gold_url": "policies.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "h16",
+   "question": "Do you sell patient information to third parties?",
+   "answerable": true,
+   "refused": false,
+   "latency_ms": 80.7,
+   "confidence": 0.754,
+   "answer": "We follow HIPAA and never sell patient information. [1]",
+   "backend_used": "extractive",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/policies.html"
+   ],
+   "gold_url": "policies.html",
+   "hit1": true,
+   "hit3": true,
+   "has_fact": true,
+   "cites_gold": true
+  },
+  {
+   "id": "hu01",
+   "question": "Do you offer teeth straightening with traditional wire braces for teenagers?",
+   "answerable": false,
+   "refused": true,
+   "latency_ms": 25.4,
+   "confidence": 0.399,
+   "answer": "I couldn't find that on Harbor Dental Studio's website, and I'd rather not guess. If you leave your name and email, the team can get back to you with a proper answer.",
+   "backend_used": "extractive",
+   "sources": []
+  },
+  {
+   "id": "hu02",
+   "question": "How much does an orthodontist charge for braces?",
+   "answerable": false,
+   "refused": false,
+   "latency_ms": 142.0,
+   "confidence": 0.515,
+   "answer": "You can ask for a copy of your records at any time; we provide an electronic copy free of charge within 5 business days and a paper copy for a $15 fee. [1] Clear aligners: We do not provide traditional metal braces. [2]",
+   "backend_used": "extractive",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/policies.html",
+    "http://127.0.0.1:8000/demo-site/services.html"
+   ]
+  },
+  {
+   "id": "hu03",
+   "question": "What's the best toothpaste for sensitive teeth?",
+   "answerable": false,
+   "refused": false,
+   "latency_ms": 133.6,
+   "confidence": 0.586,
+   "answer": "Some people notice sensitivity for a day or two after whitening. [1] We can give you a desensitising gel, and take-home trays let you whiten more slowly if you are prone to it. [1] Whitening does not work on crowns, veneers or fillings. [1]",
+   "backend_used": "extractive",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/faq.html"
+   ]
+  },
+  {
+   "id": "hu04",
+   "question": "Can you book me a flight to Seattle?",
+   "answerable": false,
+   "refused": true,
+   "latency_ms": 47.0,
+   "confidence": 0.156,
+   "answer": "I couldn't find that on Harbor Dental Studio's website, and I'd rather not guess. If you leave your name and email, the team can get back to you with a proper answer.",
+   "backend_used": "extractive",
+   "sources": []
+  },
+  {
+   "id": "hu05",
+   "question": "Do you provide dentures?",
+   "answerable": false,
+   "refused": true,
+   "latency_ms": 27.6,
+   "confidence": 0.471,
+   "answer": "I couldn't find that on Harbor Dental Studio's website, and I'd rather not guess. If you leave your name and email, the team can get back to you with a proper answer.",
+   "backend_used": "extractive",
+   "sources": []
+  },
+  {
+   "id": "hu06",
+   "question": "Is Dr. Okafor married?",
+   "answerable": false,
+   "refused": false,
+   "latency_ms": 130.6,
+   "confidence": 0.776,
+   "answer": "Dr. Maya Okafor, DDS: Maya opened the practice in 2012 after eight years in community clinics. [1] Dr. Maya Okafor, DDS: She treats adults and children and has a particular interest in helping nervous patients feel in control of their visit. [1] Dr. Maya Okafor, DDS: She sees patients Monday to Thursday. [1]",
+   "backend_used": "extractive",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/team.html"
+   ]
+  },
+  {
+   "id": "hu07",
+   "question": "Do you take Kaiser insurance?",
+   "answerable": false,
+   "refused": true,
+   "latency_ms": 87.2,
+   "confidence": 0.148,
+   "answer": "I couldn't find that on Harbor Dental Studio's website, and I'd rather not guess. If you leave your name and email, the team can get back to you with a proper answer.",
+   "backend_used": "extractive",
+   "sources": []
+  },
+  {
+   "id": "hu08",
+   "question": "Can you tell me how to whiten teeth at home with baking soda?",
+   "answerable": false,
+   "refused": false,
+   "latency_ms": 195.6,
+   "confidence": 0.505,
+   "answer": "In-office whitening takes about 75 minutes and usually lightens teeth by several shades. [1] Teeth whitening: Take-home trays are made to fit your teeth and are used for one to two weeks. [1] We can give you a desensitising gel, and take-home trays let you whiten more slowly if you are prone to it. [2]",
+   "backend_used": "extractive",
+   "sources": [
+    "http://127.0.0.1:8000/demo-site/services.html",
+    "http://127.0.0.1:8000/demo-site/faq.html"
+   ]
+  },
+  {
+   "id": "hu09",
+   "question": "What is your Instagram handle?",
+   "answerable": false,
+   "refused": true,
+   "latency_ms": 80.8,
+   "confidence": 0.021,
+   "answer": "I couldn't find that on Harbor Dental Studio's website, and I'd rather not guess. If you leave your name and email, the team can get back to you with a proper answer.",
+   "backend_used": "extractive",
+   "sources": []
+  },
+  {
+   "id": "hu10",
+   "question": "Do you offer a military discount?",
+   "answerable": false,
+   "refused": true,
+   "latency_ms": 51.9,
+   "confidence": 0.113,
+   "answer": "I couldn't find that on Harbor Dental Studio's website, and I'd rather not guess. If you leave your name and email, the team can get back to you with a proper answer.",
+   "backend_used": "extractive",
+   "sources": []
+  }
+ ],
+ "meta": {
+  "backend": "extractive",
+  "questions_file": "eval/holdout.json",
+  "date": "2026-12-08",
+  "machine": "Windows-11-10.0.26300-SP0",
+  "gpu": "not used",
+  "embed_model": "BAAI/bge-small-en-v1.5",
+  "dense_lo": 0.55,
+  "dense_hi": 0.8,
+  "coverage_min": 0.395,
+  "model": "none",
+  "command": "uv run python scripts/eval.py --backend extractive --questions eval/holdout.json"
+ }
+}

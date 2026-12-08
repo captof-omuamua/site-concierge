@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="robots" content="noindex">
+<title>Admin | site-concierge</title>
+<link rel="stylesheet" href="/static/fonts.css">
+<style>
+:root{--ink:#0B1634;--navy:#1E3C6E;--slate:#8294A8;--sand:#EBAE7F;--ember:#E76C28;--paper:#F6F3EE;--line:#E1D8C7;--ok:#5E765E;--white:#FFFDF9;
+--sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--mono:"JetBrains Mono",ui-monospace,Consolas,monospace}
+*{box-sizing:border-box}html{color-scheme:light}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 15px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+.bar{border-bottom:1px solid var(--line);background:var(--white)}
+.bar .in{max-width:1120px;margin:0 auto;padding:0 32px;display:flex;align-items:center;justify-content:space-between;height:64px;gap:24px}
+.brand{font-weight:650;letter-spacing:-.01em;font-size:16px}
+.brand small{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--slate);font-weight:600}
+nav{display:flex;gap:4px;height:100%}
+nav button{border:0;background:none;font:inherit;font-size:14px;color:var(--ink);padding:0 14px;height:100%;border-bottom:2px solid transparent;cursor:pointer}
+nav button[aria-selected=true]{border-color:var(--navy);font-weight:600}
+nav button:hover{background:var(--paper)}
+nav .n{font-family:var(--mono);font-size:12px;color:var(--slate);margin-left:6px}
+.out{border:1px solid var(--line);background:none;border-radius:3px;padding:6px 12px;font:inherit;font-size:13px;cursor:pointer;color:var(--ink)}
+.out:hover{background:var(--paper)}
+main{max-width:1120px;margin:0 auto;padding:40px 32px 80px}
+h1{font-size:26px;letter-spacing:-.02em;margin:0 0 4px;font-weight:650}
+.sub{color:#3a4766;margin:0 0 32px;max-width:46em}
+.label{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--slate);font-weight:600;margin:0 0 10px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);background:var(--white);margin-bottom:40px}
+.stat{padding:20px 24px;border-right:1px solid var(--line)}.stat:last-child{border:0}
+.stat b{display:block;font:600 30px/1.1 var(--mono);letter-spacing:-.02em}
+.stat span{font-size:12.5px;color:#3a4766}
+table{width:100%;border-collapse:collapse;background:var(--white);border:1px solid var(--line);font-size:14px}
+th{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--slate);font-weight:600;text-align:left;padding:10px 16px;border-bottom:1px solid var(--line);background:var(--paper)}
+td{padding:12px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+td.num,th.num{text-align:right;font-family:var(--mono);font-size:13px;white-space:nowrap}
+.mono{font-family:var(--mono);font-size:13px}
+.muted{color:var(--slate)}
+.btn{border:1px solid var(--navy);background:var(--navy);color:#fff;border-radius:3px;padding:7px 14px;font:inherit;font-size:13.5px;font-weight:550;cursor:pointer}
+.btn:hover{background:var(--ink)}.btn[disabled]{opacity:.5;cursor:default}
+.btn.ghost{background:none;color:var(--navy)}.btn.ghost:hover{background:var(--white)}
+.row{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:12px}
+.pill{display:inline-block;font:600 11px var(--mono);padding:1px 7px;border-radius:2px;border:1px solid var(--line);background:var(--paper);color:#3a4766}
+.pill.warn{border-color:var(--ember);color:var(--ember);background:var(--white)}
+.pill.ok{border-color:var(--ok);color:var(--ok);background:var(--white)}
+.conv{border:1px solid var(--line);background:var(--white);margin-bottom:12px}
+.conv summary{cursor:pointer;padding:14px 20px;display:flex;gap:16px;align-items:baseline;list-style:none}
+.conv summary::-webkit-details-marker{display:none}
+.conv summary .q{flex:1;font-weight:550}
+.conv .msgs{border-top:1px solid var(--line);padding:16px 20px;display:grid;gap:12px;background:#FBF8F3}
+.msg{display:grid;grid-template-columns:72px 1fr;gap:12px;font-size:14px}
+.msg .who{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--slate);font-weight:600;padding-top:2px}
+.msg.ref .who{color:var(--ember)}
+.msg a{color:var(--navy)}
+.empty{padding:32px;text-align:center;color:#3a4766;border:1px dashed var(--line);background:var(--white)}
+.login{max-width:380px;margin:12vh auto;padding:32px;border:1px solid var(--line);background:var(--white)}
+.login h1{font-size:20px}
+.login input{width:100%;font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:3px;margin:12px 0}
+.err{color:var(--ember);font-size:13px;min-height:20px}
+.hint{border-left:3px solid var(--sand);background:var(--white);padding:12px 16px;margin-bottom:20px;font-size:14px;max-width:52em}
+@media(max-width:820px){.stats{grid-template-columns:1fr 1fr}.stat{border-bottom:1px solid var(--line)}main,.bar .in{padding-left:16px;padding-right:16px}.bar .in{flex-wrap:wrap;height:auto;padding-top:12px}nav{overflow-x:auto}table{display:block;overflow-x:auto}}
+button:focus-visible,input:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var(--ember);outline-offset:2px}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+(function () {
+  "use strict";
+  var app = document.getElementById("app");
+  var token = "";
+  try { token = sessionStorage.getItem("sc-admin") || ""; } catch (e) {}
+  var m = /[#&]t=([^&]+)/.exec(location.hash);
+  var hashTab = /[#&]tab=(\w+)/.exec(location.hash);
+  if (m) { token = decodeURIComponent(m[1]); try { sessionStorage.setItem("sc-admin", token); } catch (e) {} history.replaceState(null, "", location.pathname); }
+  var tab = "overview", data = {};
+  if (hashTab) tab = hashTab[1];
+
+  function h(tag, attrs, kids) {
+    var e = document.createElement(tag);
+    Object.keys(attrs || {}).forEach(function (k) {
+      if (k === "class") e.className = attrs[k]; else if (k === "text") e.textContent = attrs[k];
+      else if (k.slice(0, 2) === "on") e.addEventListener(k.slice(2), attrs[k]); else e.setAttribute(k, attrs[k]);
+    });
+    [].concat(kids || []).forEach(function (c) { if (c != null) e.appendChild(typeof c === "string" ? document.createTextNode(c) : c); });
+    return e;
+  }
+  function api(path, opts) {
+    opts = opts || {}; opts.headers = Object.assign({ Authorization: "Bearer " + token }, opts.headers || {});
+    return fetch(path, opts).then(function (r) {
+      if (r.status === 401 || r.status === 503) return r.json().then(function (j) { throw { auth: true, msg: j.detail }; });
+      if (!r.ok) return r.json().then(function (j) { throw { msg: j.detail || ("HTTP " + r.status) }; });
+      return r;
+    });
+  }
+  function when(ts) { if (!ts) return "never"; var d = new Date(ts * 1000); return d.toLocaleDateString(undefined, { month: "short", day: "numeric" }) + " " + d.toLocaleTimeString(undefined, { hour: "2-digit", minute: "2-digit" }); }
+
+  function login(msg) {
+    app.textContent = "";
+    var inp = h("input", { type: "password", "aria-label": "Admin token", autocomplete: "current-password", placeholder: "Admin token" });
+    var err = h("div", { class: "err", role: "alert", text: msg || "" });
+    var f = h("form", { class: "login", onsubmit: function (e) { e.preventDefault(); token = inp.value; try { sessionStorage.setItem("sc-admin", token); } catch (x) {} load(); } },
+      [h("p", { class: "label", text: "site-concierge" }), h("h1", { text: "Admin sign-in" }), inp, err, h("button", { class: "btn", type: "submit", text: "Sign in" })]);
+    app.appendChild(f); inp.focus();
+  }
+
+  function load() {
+    Promise.all([api("/api/admin/overview"), api("/api/admin/conversations?limit=100"), api("/api/admin/unanswered"), api("/api/admin/leads")])
+      .then(function (rs) { return Promise.all(rs.map(function (r) { return r.json(); })); })
+      .then(function (d) { data = { overview: d[0], conversations: d[1], unanswered: d[2], leads: d[3] }; render(); })
+      .catch(function (e) { if (e.auth) login(token ? e.msg : ""); else app.textContent = "Error: " + (e.msg || e); });
+  }
+
+  function render() {
+    app.textContent = "";
+    var tabs = [["overview", "Overview", null], ["conversations", "Conversations", data.conversations.length], ["unanswered", "Unanswered", data.unanswered.length], ["leads", "Leads", data.leads.length]];
+    var nav = h("nav", { role: "tablist", "aria-label": "Sections" }, tabs.map(function (t) {
+      var b = h("button", { role: "tab", "aria-selected": String(tab === t[0]), onclick: function () { tab = t[0]; render(); } }, [t[1], t[2] != null ? h("span", { class: "n", text: String(t[2]) }) : null]);
+      return b;
+    }));
+    app.appendChild(h("div", { class: "bar" }, h("div", { class: "in" }, [
+      h("div", { class: "brand" }, [h("small", { text: "site-concierge" }), "Admin"]), nav,
+      h("button", { class: "out", onclick: function () { token = ""; try { sessionStorage.removeItem("sc-admin"); } catch (e) {} login(""); }, text: "Sign out" })])));
+    var main = h("main", { role: "tabpanel" });
+    ({ overview: viewOverview, conversations: viewConversations, unanswered: viewUnanswered, leads: viewLeads })[tab](main);
+    app.appendChild(main);
+  }
+
+  function viewOverview(main) {
+    var s = data.overview.stats;
+    main.appendChild(h("h1", { text: "Overview" }));
+    main.appendChild(h("p", { class: "sub", text: "What visitors are asking, what the assistant could not answer, and who left their details. Answer backend: " + data.overview.backend + "." }));
+    var rate = s.answers ? Math.round(100 * (s.answers - s.unanswered) / s.answers) + "%" : "-";
+    main.appendChild(h("div", { class: "stats" }, [["Conversations", s.conversations], ["Answered from the site", rate], ["Unanswered questions", s.unanswered], ["Leads", s.leads]].map(function (x) {
+      return h("div", { class: "stat" }, [h("b", { text: String(x[1]) }), h("span", { text: x[0] })]);
+    })));
+    main.appendChild(h("p", { class: "label", text: "Sites" }));
+    var rows = data.overview.sites.map(function (si) {
+      var btn = h("button", { class: "btn ghost", text: "Re-crawl", onclick: function () {
+        btn.disabled = true; btn.textContent = "Starting…";
+        api("/api/admin/recrawl", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ site: si.site }) })
+          .then(function () { setTimeout(load, 2500); }).catch(function (e) { btn.disabled = false; btn.textContent = "Re-crawl"; alert(e.msg || e); });
+      } });
+      if (!si.source_url || /running/.test(si.crawl_status)) btn.disabled = true;
+      var ok = /^ok/.test(si.crawl_status);
+      return h("tr", {}, [h("td", {}, [h("b", { text: si.name || si.site }), h("div", { class: "mono muted", text: si.site })]), h("td", { class: "mono", text: si.source_url || "files" }),
+        h("td", { class: "num", text: si.pages + " / " + si.chunks }), h("td", {}, [h("span", { class: "pill " + (ok ? "ok" : "warn"), text: si.crawl_status || "-" }), h("div", { class: "muted", style: "font-size:12.5px;margin-top:4px", text: "Last indexed " + when(si.last_crawled) })]), h("td", {}, btn)]);
+    });
+    main.appendChild(h("table", {}, [h("thead", {}, h("tr", {}, [h("th", { text: "Site" }), h("th", { text: "Source" }), h("th", { class: "num", text: "Pages / chunks" }), h("th", { text: "Index" }), h("th", { text: "" })])), h("tbody", {}, rows)]));
+  }
+
+  function viewConversations(main) {
+    main.appendChild(h("h1", { text: "Conversations" }));
+    main.appendChild(h("p", { class: "sub", text: "Every chat, newest first. Answers that were refused are marked." }));
+    if (!data.conversations.length) { main.appendChild(h("div", { class: "empty", text: "No conversations yet. Open the demo site and ask the assistant something." })); return; }
+    data.conversations.forEach(function (c) {
+      var first = c.messages.filter(function (m) { return m.role === "user"; })[0];
+      var refused = c.messages.some(function (m) { return m.refused; });
+      var body = h("div", { class: "msgs" }, c.messages.map(function (m) {
+        var kids = [h("div", { class: "who", text: m.role === "user" ? "Visitor" : (m.refused ? "Refused" : "Answer") }), h("div", {}, [m.content].concat((m.sources || []).map(function (s) {
+          return h("div", { class: "mono muted", style: "font-size:12px;margin-top:4px" }, ["[" + s.n + "] ", h("a", { href: s.url, target: "_blank", rel: "noopener", text: s.url.replace(/^https?:\/\/[^/]+/, "") })]);
+        })))];
+        return h("div", { class: "msg" + (m.refused ? " ref" : "") }, kids);
+      }));
+      main.appendChild(h("details", { class: "conv" }, [h("summary", {}, [h("span", { class: "q", text: first ? first.content : "(empty)" }), refused ? h("span", { class: "pill warn", text: "unanswered" }) : null,
+        h("span", { class: "mono muted", text: c.messages.length / 2 + " Q" }), h("span", { class: "mono muted", text: when(c.updated) })]), body]));
+    });
+  }
+
+  function viewUnanswered(main) {
+    main.appendChild(h("h1", { text: "Unanswered questions" }));
+    main.appendChild(h("p", { class: "sub", text: "Questions the assistant declined to answer because the site has no matching content. Each one is a page worth writing." }));
+    if (!data.unanswered.length) { main.appendChild(h("div", { class: "empty", text: "Nothing unanswered so far." })); return; }
+    var rows = data.unanswered.map(function (u) {
+      return h("tr", {}, [h("td", { text: u.question }), h("td", { class: "num", text: String(u.count) }), h("td", { class: "num", text: u.avg_confidence.toFixed(2) }), h("td", { class: "num", text: when(u.last_ts) })]);
+    });
+    main.appendChild(h("table", {}, [h("thead", {}, h("tr", {}, [h("th", { text: "Question" }), h("th", { class: "num", text: "Times asked" }), h("th", { class: "num", text: "Best match" }), h("th", { class: "num", text: "Last asked" })])), h("tbody", {}, rows)]));
+  }
+
+  function viewLeads(main) {
+    main.appendChild(h("div", { class: "row" }, [h("div", {}, [h("h1", { text: "Leads" }), h("p", { class: "sub", style: "margin:0", text: "Visitors who left a name and email, with the question they were asking." })]),
+      h("button", { class: "btn", text: "Export CSV", onclick: function () {
+        api("/api/admin/leads.csv").then(function (r) { return r.blob(); }).then(function (b) {
+          var a = document.createElement("a"); a.href = URL.createObjectURL(b); a.download = "leads.csv"; document.body.appendChild(a); a.click(); a.remove();
+        });
+      } })]));
+    if (!data.leads.length) { main.appendChild(h("div", { class: "empty", text: "No leads yet." })); return; }
+    var rows = data.leads.map(function (l) {
+      return h("tr", {}, [h("td", { class: "num", text: when(l.ts) }), h("td", { text: l.name }), h("td", { class: "mono", text: l.email }), h("td", { text: l.question || "-" })]);
+    });
+    main.appendChild(h("table", {}, [h("thead", {}, h("tr", {}, [h("th", { class: "num", text: "Received" }), h("th", { text: "Name" }), h("th", { text: "Email" }), h("th", { text: "Question" })])), h("tbody", {}, rows)]));
+  }
+
+  if (token) load(); else login("");
+})();
+</script>
+</body>
+</html>
